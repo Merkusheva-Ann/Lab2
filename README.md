@@ -4,3 +4,6 @@
 Использованные уязвимости:
 1) A03 Injection - SQLi через конкатенацию строк в `/login`
 2) A07 Identification & Auth Failures - Пароли в открытом виде + нет rate limit
+
+
+Скриншоты результатов работы приведены в папке images
